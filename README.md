@@ -1,16 +1,39 @@
-## Hi there 👋
+# Nemanja Čubrlo
 
-<!--
-**nemanja-bit/nemanja-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder of NC Studio · Web Designer & Front-End Developer**
 
-Here are some ideas to get you started:
+I design and develop modern websites for businesses, combining clear visual direction, responsive front-end development, and interactive web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## NC Studio
+
+NC Studio is my web design and development studio focused on creating modern websites that present businesses clearly and guide visitors toward inquiries, bookings, and purchases.
+
+🌐 **Website:** https://ncstudio-web.com/  
+✉️ **Email:** nemanja@ncstudio-web.com  
+📍 **Banja Luka, Bosnia and Herzegovina**
+
+## What I Work On
+
+- Business websites and landing pages
+- Responsive front-end development
+- E-commerce websites and interfaces
+- Interactive and cinematic web experiences
+- UI/UX and visual direction
+- AI-assisted design and development workflows
+
+## Selected Projects
+
+**Atelier Forma** — architecture and interior studio concept  
+**Vila Una** — hospitality concept  
+**Barber Shop** — local service business concept  
+**Sport Shop BiH** — e-commerce concept  
+
+> Selected portfolio projects are original NC Studio concepts created to demonstrate design, user experience, and web development.
+
+## Technologies & Tools
+
+`HTML` · `CSS` · `JavaScript` · `Git` · `GitHub` · `Netlify` · `Three.js`
+
+---
+
+**NC Studio — Web Design & Development**
